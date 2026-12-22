@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background-color: #09090b; /* zinc-950 */
+  color: #fafafa;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Make the date-picker icon visible on the dark background */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
